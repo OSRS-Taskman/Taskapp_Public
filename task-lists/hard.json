@@ -3351,20 +3351,17 @@
 			}
 		},
 		{
-			"id": "29bcf213-8476-4f13-a8b0-642115b866a9",
-			"name": "Get a Wyrm/Brimhaven graceful recolor",
-			"shortName": "Grace Recolour",
-			"tip": "Obtained through Brimhaven agility course or Wyrm agility course. Taskers have to replace their current graceful for the 2nd task, so the set you like the most should be grinded last.",
-			"wikiLink": "https://oldschool.runescape.wiki/w/Graceful_outfit",
-			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Graceful_crafting_kit_detail.png/320px-Graceful_crafting_kit_detail.png",
-			"displayItemId": 30044,
+			"id": "45872d53-37e0-419f-893f-9f4b0eebe670",
+			"name": "Get a Calcified acorn",
+			"shortName": "CalcifiedAcorn",
+			"tip": "Obtained by spending termites through Wyrm Agility Course",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Colossal_Wyrm_Agility_Course",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Calcified_acorn_detail.png/320px-Calcified_acorn_detail.png",
+			"displayItemId": 30042,
 			"verification": {
 				"method": "collection-log",
-				"itemIds": [
-					21061, 21064, 21067, 21070, 21073, 21076, 30045, 30048, 30051, 30054, 30057,
-					30060
-				],
-				"count": 12
+				"itemIds": [ 30042 ],
+				"count": 1
 			}
 		},
 		{

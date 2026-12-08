@@ -2457,20 +2457,6 @@
 			}
 		},
 		{
-			"id": "45872d53-37e0-419f-893f-9f4b0eebe670",
-			"name": "Get a Calcified acorn",
-			"shortName": "CalcifiedAcorn",
-			"tip": "Obtained by spending termites through Wyrm Agility Course",
-			"wikiLink": "https://oldschool.runescape.wiki/w/Colossal_Wyrm_Agility_Course",
-			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Calcified_acorn_detail.png/320px-Calcified_acorn_detail.png",
-			"displayItemId": 30042,
-			"verification": {
-				"method": "collection-log",
-				"itemIds": [ 30042 ],
-				"count": 1
-			}
-		},
-		{
 			"id": "fcc52f83-75ce-42fd-b62f-6d56c3879f5c",
 			"name": "Get 1 Alchemist outfit piece",
 			"shortName": "AlchemistPiece",
@@ -2639,19 +2625,30 @@
 			}
 		},
 		{
-			"id": "4e1c007c-8d85-4ddf-b2f8-fc8f80b7f22f",
-			"name": "Get a Wyrm/Brimhaven graceful recolor",
-			"shortName": "Grace Recolour",
-			"tip": "You must recolor your existing graceful, whichever graceful you want to keep do that color last.",
+			"id": "28d47d02-bffe-4227-ac7c-ab9b24d75bb0",
+			"name": "Get the Brimhaven graceful recolor",
+			"shortName": "Brim Graceful",
+			"tip": "Obtained through Brimhaven Agility Arena. Be sure to buy another set of Graceful if you want to keep previously acquired recolour sets.",
 			"wikiLink": "https://oldschool.runescape.wiki/w/Graceful_outfit",
 			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Graceful_crafting_kit_detail.png/320px-Graceful_crafting_kit_detail.png",
 			"displayItemId": 30044,
 			"verification": {
 				"method": "collection-log",
-				"itemIds": [
-					21061, 21064, 21067, 21070, 21073, 21076, 30045, 30048, 30051, 30054, 30057,
-					30060
-				],
+				"itemIds": [ 21061, 21064, 21067, 21070, 21073, 21076 ],
+				"count": 6
+			}
+		},
+		{
+			"id": "fa55995a-f28a-4301-b30f-cabac83694cb",
+			"name": "Get the Colossal Wyrm graceful recolor",
+			"shortName": "Wyrm Graceful",
+			"tip": "Obtained through Colossal Wyrm Agility Course. Be sure to buy another set of Graceful if you want to keep previously acquired recolour sets.",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Graceful_outfit",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Graceful_crafting_kit_detail.png/320px-Graceful_crafting_kit_detail.png",
+			"displayItemId": 30044,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 30045, 30048, 30051, 30054, 30057, 30060 ],
 				"count": 6
 			}
 		},
