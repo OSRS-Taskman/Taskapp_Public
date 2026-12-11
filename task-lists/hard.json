@@ -3713,6 +3713,62 @@
 				"itemIds": [ 34669 ],
 				"count": 1
 			}
+		},
+		{
+			"id": "4df8e6b0-6b62-4444-829d-63f3c329f4b7",
+			"name": "Get 1 unique from the Prison of Ræun",
+			"shortName": "Ræunning Laps",
+			"tip": "Unlocked after The Graveyard quest. Bring a lockpick to loot the chest!",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Prison_of_R%C3%A6un",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Sunken_treasure_detail.png/320px-Sunken_treasure_detail.png",
+			"displayItemId": 35033,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 35027, 35029, 35033 ],
+				"count": 1
+			}
+		},
+		{
+			"id": "eafcf2c2-fd0c-4e7b-94a1-a9fa9581e21f",
+			"name": "Get 1 unique from the Prison of Ræun",
+			"shortName": "Ræunning Laps",
+			"tip": "Unlocked after The Graveyard quest. Bring a lockpick to loot the chest!",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Prison_of_R%C3%A6un",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Sunken_treasure_detail.png/320px-Sunken_treasure_detail.png",
+			"displayItemId": 35033,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 35027, 35029, 35033 ],
+				"count": 2
+			}
+		},
+		{
+			"id": "a51a4727-bf66-4f2f-af3e-dc0b35b5129e",
+			"name": "Get 1 unique from the Prison of Ræun",
+			"shortName": "Ræunning Laps",
+			"tip": "Unlocked after The Graveyard quest. Bring a lockpick to loot the chest!",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Prison_of_R%C3%A6un",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Sunken_treasure_detail.png/320px-Sunken_treasure_detail.png",
+			"displayItemId": 35033,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 35027, 35029, 35033 ],
+				"count": 3
+			}
+		},
+		{
+			"id": "ec07341a-7852-43ac-93cc-5b22911d9be1",
+			"name": "Get the Ghostly sail fabric ",
+			"shortName": "Ghostly sail",
+			"tip": "Guaranteed loot from the secret chest in the Prison of Ræun wearing a Ring of Visibility. Desert Treasure time!",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Ghostly_sail_fabric",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Ghostly_sail_fabric_detail.png/320px-Ghostly_sail_fabric_detail.png",
+			"displayItemId": 35033,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 35031 ],
+				"count": 1
+			}
 		}
 	]
 }
