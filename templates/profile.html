@@ -61,6 +61,7 @@ Profile
                             <li id="lowercase" class="">Password must have at least one lowercase letters (a-z)</li>
                             <li id="special" class="">Password must have at least one special character. (e.g. !@#$%^&*())</li>
                             <li id="length" class="">Password must have at least 8 characters.</li>
+                            <li id="whitespace" class="">Password must not contain whitespace.</li>
                             <li id="match" class="">Password and confirm password must match.</li>
                         </ul>
                     </span>
@@ -189,6 +190,13 @@ $(document).ready(function(){
         }
         else {
             $('#length').removeClass('complete');
+        }
+
+        if (!/\s/.test($(this).val())){
+            $('#whitespace').addClass('complete');
+        }
+        else {
+            $('#whitespace').removeClass('complete');
         }
 
         for (let i = 0; i < regex_uppercase.length; i++) {
