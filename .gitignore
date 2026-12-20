@@ -10,3 +10,4 @@ Lib/
 Include/
 Scripts/
 pyvenv.cfg
+.vscode

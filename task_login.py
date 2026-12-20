@@ -183,7 +183,7 @@ Returns:
 def add_user(username, password, email, isOfficial, lmsEnabled):
     success = False
     error = None
-    reg = r"^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[?,.;'\"!@#$%^&*(){}[\]_+=\-]).{8,}$"
+    reg = r"^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[?,.;'\"!@#$%^&*(){}[\]_+=\-])\S{8,}$"
     pattern = re.compile(reg)
     match = re.search(pattern, password)
     if match:
@@ -238,7 +238,7 @@ Returns:
 
 '''
 def change_password(username, password):
-    reg = r"^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[?,.;'\"!@#$%^&*(){}[\]_+=\-]).{8,}$"
+    reg = r"^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[?,.;'\"!@#$%^&*(){}[\]_+=\-])\S{8,}$"
     pattern = re.compile(reg)
     match = re.search(pattern, password)
     error = None
